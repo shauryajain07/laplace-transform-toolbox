@@ -1,0 +1,14 @@
+{
+  "name": "math1851-laplace-transform-toolbox",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A static, interactive MATH1851 Laplace transform study reference.",
+  "scripts": {
+    "build": "node build-map.mjs && node build.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "katex": "^0.19.1",
+    "marked": "^18.3.0"
+  }
+}
